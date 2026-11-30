@@ -5,21 +5,205 @@
         <text>"this is an example question"</text>
         <points>200</points>
         <answer>"this an example question answer"</answer>
-        <difficulty>1</difficulty>
+        <difficulty>1</difficulty> (1 is easy, 2 is normal, 3 is hard, 4 is challenging)
         <tags>[ALLORNOTHING]</tags> (this is optional)
     </question>
     -->
     <question>
-        <text>"Whats the capital of France?"</text>
+        <text>"What is widely regarded as one of the games that popularized the industry, and came out before the 1980’s?"</text>
         <points>7</points>
-        <answer>"paris"</answer>
-        <difficulty>0</difficulty>
+        <answer>"Pong"</answer>
+        <difficulty>1</difficulty>
     </question>
     <question>
-        <text>"Whats the capital of France?"</text>
-        <points>7</points>
-        <answer>"paris"</answer>
-        <difficulty>0</difficulty>
+        <text>"In Mortal Kombat, what does Scorpion yell out when he throws his spear?"</text>
+        <points>9</points>
+        <answer>""</answer>
+        <difficulty>2</difficulty>
     </question>
-</answers>d
+    <question>
+        <text>"What aquatic horror game has you stranded after your ship crashed that takes place near on an underwater volcano?"</text>
+        <points>9</points>
+        <answer>"Subnautica"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What is the most popular mascot horror game? (Acronym)"</text>
+        <points>5</points>
+        <answer>"Fnaf"</answer>
+        <difficulty>1</difficulty>
+    </question>
+    <question>
+        <text>"How many reboots has Call Of Duty had?"</text>
+        <points>7</points>
+        <answer>"one"</answer>
+        <difficulty>1</difficulty>
+    </question>
+    <question>
+        <text>"What was the Game Of The Year on Spike's Video Game Awards in 2007?"</text>
+        <points>15</points>
+        <answer>"Bioshock"</answer>
+        <difficulty>4</difficulty>
+    </question>
+    <question>
+        <text>"What did eggman want most out of the sonic games?"</text>
+        <points>7</points>
+        <answer>"Emeralds"</answer>
+        <difficulty>1</difficulty>
+    </question>
+    <question>
+        <text>"What is the video game that has many installments and revolves around body horror, while also having a movie recently released?"</text>
+        <points>8</points>
+        <answer>"Resident Evil"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What popular FPS franchise that takes place in the far future had a show that got two seasons?"</text>
+        <points>9</points>
+        <answer>"Halo"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What is this popular indie game where you fall down into an underground full of monsters, where your choices matter more than anything?"</text>
+        <points>9</points>
+        <answer>"Undertale"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What was the First Video Game? (first word)"</text>
+        <points>0</points>
+        <answer>"Tennis"</answer>
+        <difficulty>1</difficulty>
+        <tags>[OPTIONAL][ALLORNOTHING][NOSCORE]</tags>
+    </question>
+    <question>
+        <text>"What was the first Godzilla game to be made?"</text>
+        <points>10</points>
+        <answer>"Godzilla"</answer>
+        <difficulty>3</difficulty>
+    </question>
+    <question>
+        <text>"What game released after 13 years of longing? (Acronym, roman numerals, one word)"</text>
+        <points>2</points>
+        <answer>"GTAVI"</answer>
+        <difficulty>1</difficulty>
+    </question>
+    <question>
+        <text>"What protagonist is a round, ball-like pink creature that can suck enemies in and gain their powers in Smash Bros?"</text>
+        <points>6</points>
+        <answer>"Kirby"</answer>
+        <difficulty>1</difficulty>
+    </question>
+    <question>
+        <text>"What part of a game is the name Toriel mocking?"</text>
+        <points>11</points>
+        <answer>"Tutorial"</answer>
+        <difficulty>3</difficulty>
+    </question>
+    <question>
+        <text>"What is the most recent installment of Sonic The Hedgehog?"</text>
+        <points>9</points>
+        <answer>"Sonic Pico Park"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What year did The First Super Mario Bros. Game came out?"</text>
+        <points>8</points>
+        <answer>"1985"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What gaming platform currently holds the world record for most people at once in one game?"</text>
+        <points>9</points>
+        <answer>"Roblox"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What is a game where you carry around a sun bulb and the protagonist addresses the player directly?"</text>
+        <points>9</points>
+        <answer>"Oneshot"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What development studio is known for abandoning their games after the second installment of them?"</text>
+        <points>9</points>
+        <answer>"Valve"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What is a Totally Accurate Battle Simulator? (Acronym)"</text>
+        <points>6</points>
+        <answer>"Tabs"</answer>
+        <difficulty>1</difficulty>
+    </question>
+    <question>
+        <text>"What game had a market worth nearly $8.7-10.4 Billion USD? (Acronym)"</text>
+        <points>9</points>
+        <answer>"CS2"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What was the First Console for Video Games?"</text>
+        <points>30</points>
+        <answer>"Magnavox Odyssey"</answer>
+        <difficulty>4</difficulty>
+    </question>
+    <question>
+        <text>"What was Sony Pictures’ First Video Game?"</text>
+        <points>11</points>
+        <answer>"dude idk"</answer>
+        <difficulty>3</difficulty>
+    </question>
+    <question>
+        <text>"Who was the first person to get the Kill Screen on Tetris?"</text>
+        <points>30</points>
+        <answer>"Willis Gibson"</answer>
+        <difficulty>4</difficulty>
+        <tags>[OPTIONAL]</tags>
+    </question>
+    <question>
+        <text>"Who is the recurring Resident Evil protagonist in Requiem?"</text>
+        <points>7</points>
+        <answer>"Leon Kennedy"</answer>
+        <difficulty>1</difficulty>
+    </question>
+    <question>
+        <text>"In pac man what happen when you get to level 256?"</text>
+        <points>9</points>
+        <answer>"idk you tell me"</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"Why do the Zombie Mobs look like Steve in Minecraft?"</text>
+        <points>9</points>
+        <answer>""</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What is the unit in Clash Royale that can jump and is a knight?"</text>
+        <points>9</points>
+        <answer>""</answer>
+        <difficulty>2</difficulty>
+    </question>
+    <question>
+        <text>"What is the theoretical limit of COD WaW zombies? (Write the integer limit)"</text>
+        <points>11</points>
+        <answer>"32-bit"</answer>
+        <difficulty>3</difficulty>
+        <tags>[OPTIONAL]</tags>
+    </question>
+    <question>
+        <text>"In Minecraft, What Materials do you need to make Netherite Armor?"</text>
+        <points>5</points>
+        <answer>"Netherite"</answer>
+        <difficulty>1</difficulty>
+    </question>
+    <question>
+        <text>"What are most Indie Games coded on?"</text>
+        <points>0</points>
+        <answer>"C#"</answer>
+        <difficulty>1</difficulty>
+        <tags>[OPTIONAL][ALLORNOTHING][NOSCORE]</tags>
+    </question>
+</answers>
 </answers>
