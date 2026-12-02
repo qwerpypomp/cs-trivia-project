@@ -18,7 +18,7 @@
     <question>
         <text>"In Mortal Kombat, what does Scorpion yell out when he throws his spear?"</text>
         <points>9</points>
-        <answer>""</answer>
+        <answer>"get over here!"</answer>
         <difficulty>2</difficulty>
     </question>
     <question>
@@ -103,7 +103,7 @@
     <question>
         <text>"What is the most recent installment of Sonic The Hedgehog?"</text>
         <points>9</points>
-        <answer>"Sonic Pico Park"</answer>
+        <answer>"Sonic Boom Dash"</answer>
         <difficulty>2</difficulty>
     </question>
     <question>
@@ -205,5 +205,4 @@
         <difficulty>1</difficulty>
         <tags>[OPTIONAL][ALLORNOTHING][NOSCORE]</tags>
     </question>
-</answers>
 </answers>
